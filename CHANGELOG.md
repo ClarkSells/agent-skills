@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-31
+
+Daily scout.
+
+Upgraded:
+- `skills/maplibre-parcel-maps/SKILL.md`: manby path for building PMTiles straight from GeoParquet/DuckDB, with a side-by-side check before swapping a working tippecanoe build.
+
+Added to tools.md:
+- manby
+- open-financial-data
+
+Cut: new headless browsers/scrapers (overlap Scrapling), new GIS/map consoles (overlap QGIS/DuckDB tools), small spreadsheet linters (overlap Spreadsheet Auditor), heavy orchestration frameworks, incremental Claude Code/Codex/Cursor changelog items.
+
 ## 2026-12-29
 
 Seeded the repo from the first research pass.

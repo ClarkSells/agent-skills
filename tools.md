@@ -25,6 +25,8 @@ Catalog of tools that fit Clark's CRE data, map, and agent builds. One line each
 - [Aleph](https://github.com/Belluxx/Aleph): buildings, elevation, satellite and street imagery for an area or point. Aleph's README says downloading Google imagery and Street View breaks Google's terms; terrain tiles are open.
 - [TerraLab GeoAI skills](https://github.com/TerraLabAI/geoai-skills): GIS skills for CRS, spatial SQL, joins and data sourcing.
 - [MapLibre agent skills](https://github.com/maplibre/maplibre-agent-skills): eval-tested MapLibre skills for tiles, PMTiles, styling and wiring.
+- [manby](https://github.com/birkskyum/manby): pip-installable vector tile builder that writes PMTiles straight from GeoParquet or a DuckDB query, tippecanoe-compatible options and much faster per its README; pre-1.0, pin the version (BSD-2).
+- [open-financial-data](https://github.com/naturalintell/open-financial-data): searchable catalog of ~1,478 public financial, real-estate and ownership datasets (Census permits, HUD User, FHFA, GLEIF, business registries) with resumable Python downloaders; run `./ofd show <id>` and `./ofd fetch <id> --limit 5` before a full pull; thin on Texas county data (MIT code; check each dataset's license).
 - [Spreadsheet Auditor](https://github.com/petehottelet/spreadsheet-auditor): deterministic audit of Excel models for formula errors, drift and broken ranges.
 - [MinerU](https://github.com/opendatalab/MinerU): PDFs, scans and Office docs to Markdown/JSON with tables; useful for recorded deeds, OM PDFs and appraisal reports.
 
