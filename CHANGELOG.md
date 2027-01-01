@@ -1,5 +1,18 @@
 # Changelog
 
+## 2027-01-01
+
+Daily scout.
+
+Upgraded:
+- `skills/dark-map-console-ui/SKILL.md`: inventory the on-screen data before a redesign and treat it as a contract, fix layers in a fixed order, and run a before/after regression check (protected numbers, console errors, overflow, contrast) on every agent edit.
+
+Added to tools.md:
+- single-file-html-qa
+- unslop-dashboard
+
+Cut: game/3D/video skills, memory MCPs (claude-mem already listed), marketing skill packs, new browser agents (overlap Scrapling/agent-browser), prompt-injection scanners, AI resource directories.
+
 ## 2026-12-31
 
 Daily scout.

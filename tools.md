@@ -43,3 +43,5 @@ Catalog of tools that fit Clark's CRE data, map, and agent builds. One line each
 - [Recordly](https://github.com/webadderallorg/Recordly): screen recorder with auto-zoom on clicks for demo videos.
 - [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills): graded list of agent video tools for demo/tour videos.
 - [OpenSEO](https://github.com/every-app/open-seo): open-source SEO with MCP/skills; relevant to Restaurant AI Norman sites.
+- [single-file-html-qa](https://github.com/chillchill416/single-file-html-qa): copy an HTML file before an agent edit, then one Node command runs 12 pass/fail checks (protected numbers/text via protect.json, console errors, overflow at 5 widths, contrast, print text diff, dead external links); fits single-file map consoles and demo pages. Needs Node 20+ and local Chrome via playwright-core; `--static-only` runs with no deps (MIT; README mostly Chinese).
+- [unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard): skill that redesigns a vibecoded dashboard layer by layer while keeping every number; its look is light/white, so borrow the method for dark consoles, not the CSS (MIT).
