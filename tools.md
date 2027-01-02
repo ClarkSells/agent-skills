@@ -37,6 +37,7 @@ Catalog of tools that fit Clark's CRE data, map, and agent builds. One line each
 - [Obsidian skills](https://github.com/obsidianmd/obsidian-skills): edit Obsidian Markdown, Bases and Canvas; fits a markdown intel vault.
 - [claude-mem](https://github.com/thedotmack/claude-mem): carries notes across coding-agent sessions on long builds.
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop): drive desktop apps via accessibility tree; could test the CRE Claw Electron app.
+- [unfuck](https://github.com/DeadInternetStudios/unfuck): cleanup skill for agent-built repos; `/how-fucked` scores dead code, copy-paste and duplicate functions (read-only), `/unfuck` records current app behavior (browser if there's a UI), proves the replay catches planted bugs, then cleans in small steps on its own branch and drops any step that changes behavior, ending with a receipt of what nobody checked; fits older Claude Code/Codex builds like CRE Claw or the DFW consoles before adding features. Local only, lists bugs instead of fixing them; needs Node 22+ and git (MIT, found 2027-01-02).
 
 ## Product, SEO, and demos
 

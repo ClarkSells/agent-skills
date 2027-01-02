@@ -1,5 +1,14 @@
 # Changelog
 
+## 2027-01-02
+
+Daily scout.
+
+Added to tools.md:
+- unfuck
+
+Cut: game/3D/animation and video skills, a multi-angle code-review skill (Claude Code ships /code-review; spec-and-fresh-review covers it), a value-tracing playbook (one-task benchmark), UI microcopy skill, remote-sensing GIS skill (parcel-spatial-joins and TerraLab cover the parts that matter), OpenStreet3D street LiDAR (not CRE-relevant yet), another from-scratch headless browser (overlaps Scrapling), cross-harness memory MCPs (claude-mem listed).
+
 ## 2027-01-01
 
 Daily scout.
